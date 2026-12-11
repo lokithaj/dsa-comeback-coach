@@ -1,0 +1,268 @@
+date,topic,problem,difficulty,solved,time_min,hints
+2026-06-01 17:15,arrays,Best Time to Buy and Sell Stock,Easy,1,7,0
+2026-06-01 17:39,arrays,Best Time to Buy and Sell Stock,Easy,1,9,0
+2026-06-01 18:03,arrays,Best Time to Buy and Sell Stock,Easy,1,21,0
+2026-06-01 18:27,arrays,Product of Array Except Self,Medium,1,25,0
+2026-06-03 20:50,arrays,Rotate Array,Medium,1,39,0
+2026-06-03 21:14,arrays,Best Time to Buy and Sell Stock,Easy,1,10,0
+2026-06-03 21:38,arrays,Product of Array Except Self,Medium,1,37,0
+2026-06-03 22:02,arrays,Best Time to Buy and Sell Stock,Easy,1,16,0
+2026-06-04 19:38,arrays,Best Time to Buy and Sell Stock,Easy,1,21,0
+2026-06-04 20:02,arrays,Best Time to Buy and Sell Stock,Easy,1,8,0
+2026-06-04 20:26,arrays,Best Time to Buy and Sell Stock,Easy,1,19,1
+2026-06-05 17:52,arrays,Best Time to Buy and Sell Stock,Easy,1,17,0
+2026-06-05 18:16,arrays,Rotate Array,Medium,1,30,0
+2026-06-05 18:40,arrays,Best Time to Buy and Sell Stock,Easy,1,26,1
+2026-06-05 19:04,arrays,Best Time to Buy and Sell Stock,Easy,1,15,0
+2026-06-06 17:44,arrays,Rotate Array,Medium,1,23,0
+2026-06-06 18:08,arrays,Product of Array Except Self,Medium,1,32,0
+2026-06-06 18:32,arrays,Product of Array Except Self,Medium,1,37,0
+2026-06-06 18:56,arrays,Best Time to Buy and Sell Stock,Easy,1,11,0
+2026-06-07 21:53,strings,Longest Common Prefix,Easy,0,12,2
+2026-06-08 19:10,strings,Zigzag Conversion,Medium,1,38,0
+2026-06-09 22:42,strings,Longest Common Prefix,Easy,0,20,1
+2026-06-11 19:33,arrays,Rotate Array,Medium,1,29,1
+2026-06-11 19:57,strings,Reverse Words in a String,Medium,1,40,0
+2026-06-11 20:21,arrays,Best Time to Buy and Sell Stock,Easy,1,15,0
+2026-06-12 18:13,hashing,Two Sum,Easy,0,23,1
+2026-06-12 18:37,hashing,Group Anagrams,Medium,1,25,0
+2026-06-12 19:01,hashing,Two Sum,Easy,1,15,0
+2026-06-13 21:35,arrays,Product of Array Except Self,Medium,1,26,0
+2026-06-13 21:59,strings,Reverse Words in a String,Medium,1,38,2
+2026-06-13 22:23,hashing,Group Anagrams,Medium,1,37,0
+2026-06-14 20:32,hashing,Two Sum,Easy,1,18,0
+2026-06-14 20:56,strings,Longest Common Prefix,Easy,1,24,0
+2026-06-15 21:48,arrays,Best Time to Buy and Sell Stock,Easy,1,9,0
+2026-06-15 22:12,hashing,Group Anagrams,Medium,1,39,0
+2026-06-18 22:17,hashing,Group Anagrams,Medium,1,29,0
+2026-06-18 22:41,hashing,Two Sum,Easy,1,17,0
+2026-06-18 23:05,hashing,Group Anagrams,Medium,1,23,0
+2026-06-18 23:29,hashing,Longest Consecutive Sequence,Medium,1,55,0
+2026-06-20 18:30,two_pointers,Container With Most Water,Medium,1,29,0
+2026-06-21 20:58,strings,Longest Common Prefix,Easy,1,12,0
+2026-06-21 21:22,two_pointers,3Sum,Medium,1,45,0
+2026-06-21 21:46,arrays,Product of Array Except Self,Medium,1,31,0
+2026-06-22 17:47,two_pointers,Valid Palindrome,Easy,1,11,0
+2026-06-22 18:11,hashing,Two Sum,Easy,1,14,0
+2026-06-24 21:21,strings,Longest Common Prefix,Easy,1,7,0
+2026-06-25 18:08,two_pointers,3Sum,Medium,1,43,0
+2026-06-25 18:32,two_pointers,Valid Palindrome,Easy,1,13,0
+2026-06-25 18:56,arrays,Product of Array Except Self,Medium,1,37,0
+2026-06-25 19:20,hashing,Longest Consecutive Sequence,Medium,1,30,0
+2026-06-26 19:16,prefix_sum,Subarray Sum Equals K,Medium,0,43,1
+2026-06-27 19:17,hashing,Longest Consecutive Sequence,Medium,1,28,0
+2026-06-29 21:16,strings,Longest Common Prefix,Easy,1,10,0
+2026-06-29 21:40,prefix_sum,Range Sum Query - Immutable,Easy,1,21,1
+2026-06-29 22:04,prefix_sum,Subarray Sum Equals K,Medium,1,28,0
+2026-06-29 22:28,prefix_sum,Subarray Sum Equals K,Medium,1,21,0
+2026-07-01 22:58,arrays,Rotate Array,Medium,1,28,0
+2026-07-01 23:22,prefix_sum,Subarray Sum Equals K,Medium,1,30,0
+2026-07-01 23:46,prefix_sum,Find Pivot Index,Easy,1,13,0
+2026-07-02 20:09,prefix_sum,Range Sum Query - Immutable,Easy,1,16,0
+2026-07-02 20:33,hashing,Two Sum,Easy,1,15,0
+2026-07-02 20:57,two_pointers,3Sum,Medium,1,39,0
+2026-07-02 21:21,two_pointers,3Sum,Medium,1,34,1
+2026-07-03 20:35,sorting,Merge Sorted Array,Easy,1,15,0
+2026-07-03 20:59,strings,Zigzag Conversion,Medium,1,21,0
+2026-07-04 21:24,sorting,Sort Colors,Medium,1,37,1
+2026-07-04 21:48,arrays,Rotate Array,Medium,1,38,0
+2026-07-04 22:12,hashing,Group Anagrams,Medium,0,44,1
+2026-07-04 22:36,sorting,Merge Intervals,Medium,1,32,0
+2026-07-05 19:29,strings,Zigzag Conversion,Medium,1,36,0
+2026-07-05 19:53,hashing,Longest Consecutive Sequence,Medium,1,64,0
+2026-07-05 20:17,two_pointers,Container With Most Water,Medium,1,18,0
+2026-07-05 20:41,prefix_sum,Find Pivot Index,Easy,1,17,0
+2026-07-06 20:47,hashing,Two Sum,Easy,1,11,0
+2026-07-06 21:11,arrays,Product of Array Except Self,Medium,1,30,0
+2026-07-06 21:35,arrays,Rotate Array,Medium,1,47,0
+2026-07-06 21:59,prefix_sum,Range Sum Query - Immutable,Easy,1,18,0
+2026-07-08 19:47,prefix_sum,Find Pivot Index,Easy,1,11,0
+2026-07-08 20:11,arrays,Best Time to Buy and Sell Stock,Easy,1,9,0
+2026-07-08 20:35,sorting,Merge Intervals,Medium,0,34,2
+2026-07-09 19:31,binary_search,Binary Search,Easy,1,12,0
+2026-07-09 19:55,binary_search,Koko Eating Bananas,Medium,1,21,0
+2026-07-10 22:41,sorting,Merge Intervals,Medium,1,30,0
+2026-07-10 23:05,arrays,Product of Array Except Self,Medium,1,29,1
+2026-07-10 23:29,binary_search,Binary Search,Easy,1,19,0
+2026-07-10 23:53,binary_search,Binary Search,Easy,1,23,0
+2026-07-11 18:53,strings,Longest Common Prefix,Easy,1,11,0
+2026-07-11 19:17,binary_search,Koko Eating Bananas,Medium,1,23,0
+2026-07-12 20:49,binary_search,Binary Search,Easy,1,15,0
+2026-07-12 21:13,binary_search,Binary Search,Easy,1,12,0
+2026-07-31 19:32,hashing,Longest Consecutive Sequence,Medium,1,29,0
+2026-07-31 19:56,hashing,Group Anagrams,Medium,1,39,1
+2026-07-31 20:20,prefix_sum,Find Pivot Index,Easy,1,10,0
+2026-07-31 20:44,binary_search,Median of Two Sorted Arrays,Hard,1,30,0
+2026-08-01 17:49,sliding_window,Maximum Average Subarray I,Easy,1,18,1
+2026-08-01 18:13,sliding_window,Longest Substring Without Repeating Characters,Medium,1,31,0
+2026-08-03 20:42,sliding_window,Minimum Window Substring,Hard,1,63,1
+2026-08-03 21:06,prefix_sum,Range Sum Query - Immutable,Easy,1,16,0
+2026-08-05 22:19,sliding_window,Maximum Average Subarray I,Easy,1,14,0
+2026-08-08 21:04,prefix_sum,Range Sum Query - Immutable,Easy,1,24,0
+2026-08-08 21:28,sliding_window,Maximum Average Subarray I,Easy,1,17,1
+2026-08-08 21:52,sliding_window,Longest Substring Without Repeating Characters,Medium,1,40,0
+2026-08-08 22:16,sliding_window,Maximum Average Subarray I,Easy,1,18,0
+2026-08-10 21:04,binary_search,Koko Eating Bananas,Medium,1,33,0
+2026-08-10 21:28,sliding_window,Maximum Average Subarray I,Easy,1,12,0
+2026-08-11 18:36,sliding_window,Maximum Average Subarray I,Easy,1,7,0
+2026-08-11 19:00,stack,Daily Temperatures,Medium,1,70,1
+2026-08-11 19:24,stack,Largest Rectangle in Histogram,Hard,1,70,0
+2026-08-11 19:48,hashing,Group Anagrams,Medium,1,41,1
+2026-08-12 19:16,sorting,Sort Colors,Medium,1,53,2
+2026-08-14 18:40,stack,Daily Temperatures,Medium,1,49,1
+2026-08-14 19:04,stack,Valid Parentheses,Easy,1,14,0
+2026-08-14 19:28,stack,Largest Rectangle in Histogram,Hard,1,45,0
+2026-08-14 19:52,stack,Daily Temperatures,Medium,1,31,0
+2026-08-15 19:50,sliding_window,Longest Substring Without Repeating Characters,Medium,1,59,0
+2026-08-15 20:14,stack,Daily Temperatures,Medium,1,48,0
+2026-08-15 20:38,stack,Valid Parentheses,Easy,1,12,0
+2026-08-15 21:02,hashing,Group Anagrams,Medium,1,29,0
+2026-08-16 20:24,prefix_sum,Subarray Sum Equals K,Medium,1,22,0
+2026-08-16 20:48,binary_search,Search in Rotated Sorted Array,Medium,1,28,0
+2026-08-17 17:59,prefix_sum,Range Sum Query - Immutable,Easy,1,19,0
+2026-08-17 18:23,linked_list,Linked List Cycle,Easy,1,22,0
+2026-08-17 18:47,two_pointers,Container With Most Water,Medium,1,53,0
+2026-08-17 19:11,sorting,Sort Colors,Medium,1,34,1
+2026-08-20 18:09,linked_list,Remove Nth Node From End of List,Medium,1,35,2
+2026-08-20 18:33,arrays,Rotate Array,Medium,1,32,0
+2026-08-20 18:57,binary_search,Search in Rotated Sorted Array,Medium,1,23,0
+2026-08-22 22:13,linked_list,Linked List Cycle,Easy,0,19,1
+2026-08-22 22:37,linked_list,Reverse Linked List,Easy,1,9,0
+2026-08-22 23:01,linked_list,Remove Nth Node From End of List,Medium,1,45,0
+2026-08-22 23:25,linked_list,Linked List Cycle,Easy,1,15,0
+2026-08-24 22:19,two_pointers,3Sum,Medium,1,29,0
+2026-08-24 22:43,linked_list,Linked List Cycle,Easy,1,28,2
+2026-08-25 22:50,strings,Reverse Words in a String,Medium,1,23,1
+2026-08-25 23:14,linked_list,Linked List Cycle,Easy,1,18,0
+2026-08-25 23:38,linked_list,Reverse Linked List,Easy,1,12,0
+2026-08-26 00:02,sorting,Merge Intervals,Medium,0,35,2
+2026-08-29 22:39,prefix_sum,Range Sum Query - Immutable,Easy,1,12,1
+2026-08-30 19:35,recursion,Swap Nodes in Pairs,Medium,1,30,0
+2026-08-31 21:48,recursion,Fibonacci Number,Easy,1,14,0
+2026-08-31 22:12,binary_search,Median of Two Sorted Arrays,Hard,1,57,0
+2026-09-01 21:32,recursion,Swap Nodes in Pairs,Medium,1,25,0
+2026-09-01 21:56,linked_list,Linked List Cycle,Easy,1,32,0
+2026-09-01 22:20,recursion,Fibonacci Number,Easy,1,11,0
+2026-09-01 22:44,recursion,Swap Nodes in Pairs,Medium,1,23,0
+2026-09-02 22:42,recursion,Fibonacci Number,Easy,1,9,0
+2026-09-03 17:01,backtracking,N-Queens,Hard,1,61,1
+2026-09-03 17:25,backtracking,Permutations,Medium,1,42,0
+2026-09-03 17:49,backtracking,Subsets,Medium,1,63,0
+2026-09-05 17:33,backtracking,Subsets,Medium,1,28,0
+2026-09-05 17:57,arrays,Best Time to Buy and Sell Stock,Easy,1,19,0
+2026-09-05 18:21,backtracking,Permutations,Medium,1,38,0
+2026-09-06 17:36,backtracking,Subsets,Medium,1,38,0
+2026-09-06 18:00,binary_search,Search in Rotated Sorted Array,Medium,1,29,0
+2026-09-06 18:24,backtracking,Permutations,Medium,1,28,0
+2026-09-07 22:06,arrays,Best Time to Buy and Sell Stock,Easy,1,20,1
+2026-09-07 22:30,backtracking,Subsets,Medium,1,31,0
+2026-09-07 22:54,backtracking,Permutations,Medium,1,46,0
+2026-09-08 18:40,prefix_sum,Range Sum Query - Immutable,Easy,1,13,0
+2026-09-08 19:04,stack,Daily Temperatures,Medium,1,41,0
+2026-09-08 19:28,sorting,Merge Sorted Array,Easy,1,30,1
+2026-09-09 20:27,trees,Binary Tree Level Order Traversal,Medium,0,38,1
+2026-09-09 20:51,trees,Lowest Common Ancestor of a Binary Tree,Medium,1,52,1
+2026-09-09 21:15,binary_search,Search in Rotated Sorted Array,Medium,1,26,0
+2026-09-09 21:39,trees,Binary Tree Level Order Traversal,Medium,1,25,0
+2026-09-10 22:45,trees,Binary Tree Level Order Traversal,Medium,1,59,0
+2026-09-10 23:09,binary_search,Binary Search,Easy,1,25,0
+2026-09-10 23:33,sliding_window,Minimum Window Substring,Hard,1,88,2
+2026-09-11 18:33,arrays,Rotate Array,Medium,1,22,0
+2026-09-11 18:57,sliding_window,Longest Substring Without Repeating Characters,Medium,1,23,0
+2026-09-11 19:21,two_pointers,3Sum,Medium,1,29,0
+2026-09-12 17:45,trees,Binary Tree Maximum Path Sum,Hard,1,72,2
+2026-09-12 18:09,trees,Binary Tree Level Order Traversal,Medium,1,23,0
+2026-09-12 18:33,trees,Lowest Common Ancestor of a Binary Tree,Medium,1,33,0
+2026-09-12 18:57,trees,Maximum Depth of Binary Tree,Easy,1,36,1
+2026-09-14 22:21,trees,Maximum Depth of Binary Tree,Easy,1,20,2
+2026-09-14 22:45,stack,Daily Temperatures,Medium,1,24,0
+2026-09-15 18:16,bst,Search in a Binary Search Tree,Easy,1,11,0
+2026-09-16 21:51,sorting,Merge Sorted Array,Easy,0,25,1
+2026-09-16 22:15,sliding_window,Minimum Window Substring,Hard,1,41,0
+2026-09-19 22:57,recursion,Fibonacci Number,Easy,1,14,0
+2026-09-19 23:21,sliding_window,Longest Substring Without Repeating Characters,Medium,1,62,0
+2026-09-20 22:30,bst,Search in a Binary Search Tree,Easy,0,27,2
+2026-09-20 22:54,bst,Validate Binary Search Tree,Medium,1,22,1
+2026-09-20 23:18,bst,Validate Binary Search Tree,Medium,1,35,0
+2026-09-20 23:42,bst,Validate Binary Search Tree,Medium,1,42,0
+2026-10-15 17:02,bst,Search in a Binary Search Tree,Easy,0,19,2
+2026-10-15 17:26,bst,Search in a Binary Search Tree,Easy,1,14,0
+2026-10-15 17:50,bst,Kth Smallest Element in a BST,Medium,1,34,1
+2026-10-16 18:46,sliding_window,Maximum Average Subarray I,Easy,1,17,1
+2026-10-16 19:10,recursion,Fibonacci Number,Easy,1,16,0
+2026-10-16 19:34,bst,Search in a Binary Search Tree,Easy,0,18,2
+2026-10-16 19:58,heap,Kth Largest Element in an Array,Medium,1,27,0
+2026-10-17 20:32,hashing,Group Anagrams,Medium,1,41,0
+2026-10-17 20:56,prefix_sum,Subarray Sum Equals K,Medium,1,29,0
+2026-10-17 21:20,heap,Top K Frequent Elements,Medium,1,30,0
+2026-10-18 19:38,heap,Top K Frequent Elements,Medium,1,24,0
+2026-10-19 20:40,hashing,Longest Consecutive Sequence,Medium,1,20,0
+2026-10-19 21:04,sliding_window,Longest Substring Without Repeating Characters,Medium,1,26,0
+2026-10-19 21:28,strings,Zigzag Conversion,Medium,1,47,1
+2026-10-21 22:15,heap,Merge k Sorted Lists,Hard,1,57,0
+2026-10-21 22:39,heap,Kth Largest Element in an Array,Medium,1,29,0
+2026-10-24 19:51,greedy,Assign Cookies,Easy,1,15,0
+2026-10-24 20:15,heap,Top K Frequent Elements,Medium,1,35,0
+2026-10-26 18:14,greedy,Assign Cookies,Easy,1,16,0
+2026-10-26 18:38,recursion,"Pow(x, n)",Medium,1,29,0
+2026-10-28 21:12,linked_list,Remove Nth Node From End of List,Medium,0,60,2
+2026-10-28 21:36,greedy,Gas Station,Medium,1,54,2
+2026-10-29 20:07,backtracking,Permutations,Medium,1,32,2
+2026-10-30 22:29,greedy,Jump Game,Medium,0,47,1
+2026-10-30 22:53,arrays,Best Time to Buy and Sell Stock,Easy,1,25,0
+2026-10-30 23:17,trees,Maximum Depth of Binary Tree,Easy,1,22,2
+2026-10-30 23:41,greedy,Assign Cookies,Easy,1,22,0
+2026-10-31 20:16,binary_search,Median of Two Sorted Arrays,Hard,1,116,2
+2026-10-31 20:40,trees,Lowest Common Ancestor of a Binary Tree,Medium,1,33,0
+2026-10-31 21:04,graphs,Flood Fill,Easy,0,26,2
+2026-11-01 19:48,graphs,Flood Fill,Easy,1,13,0
+2026-11-01 20:12,graphs,Course Schedule,Medium,1,26,0
+2026-11-01 20:36,strings,Zigzag Conversion,Medium,1,32,0
+2026-11-02 20:54,sliding_window,Maximum Average Subarray I,Easy,0,23,1
+2026-11-02 21:18,binary_search,Median of Two Sorted Arrays,Hard,1,83,0
+2026-11-02 21:42,prefix_sum,Subarray Sum Equals K,Medium,1,44,0
+2026-11-04 20:56,graphs,Number of Islands,Medium,0,44,2
+2026-11-05 21:21,graphs,Number of Islands,Medium,1,43,0
+2026-11-05 21:45,backtracking,Subsets,Medium,1,43,2
+2026-11-05 22:09,graphs,Flood Fill,Easy,1,24,0
+2026-11-06 21:10,sorting,Sort Colors,Medium,1,59,1
+2026-11-06 21:34,shortest_path,Path With Minimum Effort,Medium,0,33,2
+2026-11-06 21:58,shortest_path,Network Delay Time,Medium,1,33,0
+2026-11-07 20:43,shortest_path,Cheapest Flights Within K Stops,Medium,1,94,1
+2026-11-08 18:54,shortest_path,Network Delay Time,Medium,1,39,2
+2026-11-09 19:35,shortest_path,Network Delay Time,Medium,1,34,1
+2026-11-09 19:59,trees,Maximum Depth of Binary Tree,Easy,0,14,2
+2026-11-11 19:13,two_pointers,Valid Palindrome,Easy,1,14,0
+2026-11-12 19:39,hashing,Group Anagrams,Medium,1,33,0
+2026-11-12 20:03,dp_1d,House Robber,Medium,1,50,2
+2026-11-12 20:27,dp_1d,Coin Change,Medium,1,34,0
+2026-11-12 20:51,strings,Longest Common Prefix,Easy,1,24,0
+2026-11-21 18:47,heap,Top K Frequent Elements,Medium,1,36,0
+2026-11-21 19:11,dp_1d,Coin Change,Medium,0,32,2
+2026-11-21 19:35,sliding_window,Longest Substring Without Repeating Characters,Medium,1,30,0
+2026-11-22 22:42,dp_1d,House Robber,Medium,0,41,2
+2026-11-22 23:06,dp_1d,Coin Change,Medium,1,43,0
+2026-11-22 23:30,dp_1d,Climbing Stairs,Easy,1,14,1
+2026-11-22 23:54,dp_1d,House Robber,Medium,0,32,2
+2026-11-23 17:38,dp_1d,Coin Change,Medium,1,34,1
+2026-11-23 18:02,binary_search,Binary Search,Easy,1,14,0
+2026-11-23 18:26,dp_1d,Coin Change,Medium,1,36,0
+2026-11-23 18:50,dp_1d,Coin Change,Medium,1,20,0
+2026-11-25 21:41,dp_1d,House Robber,Medium,1,53,1
+2026-11-28 19:58,dp_2d,Edit Distance,Medium,1,13,0
+2026-11-28 20:22,strings,Zigzag Conversion,Medium,1,44,1
+2026-11-28 20:46,dp_2d,Edit Distance,Medium,1,19,0
+2026-11-29 17:27,dp_2d,Edit Distance,Medium,1,24,0
+2026-12-01 18:51,dp_2d,Longest Common Subsequence,Medium,0,36,2
+2026-12-02 21:49,binary_search,Binary Search,Easy,1,16,0
+2026-12-02 22:13,sorting,Merge Sorted Array,Easy,1,16,2
+2026-12-02 22:37,arrays,Best Time to Buy and Sell Stock,Easy,1,11,0
+2026-12-02 23:01,dp_1d,Climbing Stairs,Easy,0,15,1
+2026-12-03 22:47,dp_2d,Edit Distance,Medium,1,95,2
+2026-12-04 18:08,tries,Implement Trie (Prefix Tree),Medium,1,62,1
+2026-12-04 18:32,stack,Valid Parentheses,Easy,1,12,0
+2026-12-04 18:56,tries,Implement Trie (Prefix Tree),Medium,1,34,0
+2026-12-07 22:19,tries,Design Add and Search Words Data Structure,Medium,0,103,2
+2026-12-07 22:43,tries,Design Add and Search Words Data Structure,Medium,1,29,0
+2026-12-07 23:07,tries,Implement Trie (Prefix Tree),Medium,1,66,1
+2026-12-07 23:31,tries,Design Add and Search Words Data Structure,Medium,1,26,0

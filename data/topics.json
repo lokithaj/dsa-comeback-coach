@@ -1,0 +1,23 @@
+{
+  "arrays":         {"name": "Arrays",                 "level": 1, "importance": 3, "prereqs": []},
+  "strings":        {"name": "Strings",                "level": 1, "importance": 2, "prereqs": ["arrays"]},
+  "hashing":        {"name": "Hashing",                "level": 1, "importance": 3, "prereqs": ["arrays"]},
+  "two_pointers":   {"name": "Two Pointers",           "level": 1, "importance": 3, "prereqs": ["arrays"]},
+  "prefix_sum":     {"name": "Prefix Sum",             "level": 1, "importance": 2, "prereqs": ["arrays"]},
+  "sorting":        {"name": "Sorting",                "level": 1, "importance": 2, "prereqs": ["arrays"]},
+  "binary_search":  {"name": "Binary Search",          "level": 2, "importance": 3, "prereqs": ["arrays"]},
+  "sliding_window": {"name": "Sliding Window",         "level": 2, "importance": 3, "prereqs": ["two_pointers", "hashing"]},
+  "stack":          {"name": "Stack",                  "level": 2, "importance": 2, "prereqs": ["arrays"]},
+  "linked_list":    {"name": "Linked List",            "level": 1, "importance": 2, "prereqs": []},
+  "recursion":      {"name": "Recursion",              "level": 2, "importance": 3, "prereqs": []},
+  "backtracking":   {"name": "Backtracking",           "level": 3, "importance": 2, "prereqs": ["recursion"]},
+  "trees":          {"name": "Binary Trees",           "level": 2, "importance": 3, "prereqs": ["recursion"]},
+  "bst":            {"name": "Binary Search Trees",    "level": 2, "importance": 2, "prereqs": ["trees", "binary_search"]},
+  "heap":           {"name": "Heap / Priority Queue",  "level": 2, "importance": 2, "prereqs": ["trees", "sorting"]},
+  "greedy":         {"name": "Greedy",                 "level": 2, "importance": 2, "prereqs": ["sorting"]},
+  "graphs":         {"name": "Graphs (BFS / DFS)",     "level": 3, "importance": 3, "prereqs": ["trees", "hashing"]},
+  "shortest_path":  {"name": "Shortest Paths",         "level": 3, "importance": 2, "prereqs": ["graphs", "heap"]},
+  "dp_1d":          {"name": "1-D Dynamic Programming","level": 3, "importance": 3, "prereqs": ["recursion"]},
+  "dp_2d":          {"name": "2-D Dynamic Programming","level": 3, "importance": 3, "prereqs": ["dp_1d"]},
+  "tries":          {"name": "Tries",                  "level": 3, "importance": 1, "prereqs": ["trees", "strings"]}
+}

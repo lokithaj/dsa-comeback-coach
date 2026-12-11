@@ -1,0 +1,23 @@
+{
+  "l2": 0.05,
+  "guess": 0.05,
+  "slip": 0.1,
+  "theta": [
+    0.8418305156176331,
+    0.6396144180836809,
+    -0.34240638004776486,
+    0.03421314788060278,
+    -0.17239198386296947,
+    -0.08268137343350457,
+    -0.04433472176883747
+  ],
+  "features": [
+    "bias",
+    "clean recalls so far",
+    "failed recalls so far",
+    "topic level 2",
+    "topic level 3",
+    "problem Medium",
+    "problem Hard"
+  ]
+}

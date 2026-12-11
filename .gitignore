@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+# personal data: never commit
+data/leetcode_log.csv
+data/leetcode_submissions.json
+.env
+data/leetcode_questions.json
